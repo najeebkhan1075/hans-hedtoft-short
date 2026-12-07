@@ -1,0 +1,112 @@
+{
+ "full_duration": 62.683458,
+ "sentence_sum_raw": 68.903667,
+ "scale": 0.9097260092122529,
+ "sentences": [
+  {
+   "sentence": "They called the Hans Hedtoft unsinkable, yet only one lifebuoy ever came home from her maiden voyage.",
+   "start": 0.0,
+   "end": 4.705,
+   "duration": 4.705,
+   "words": 17
+  },
+  {
+   "sentence": "On the seventh of January, nineteen fifty-nine, the new Danish liner left Copenhagen for Greenland.",
+   "start": 4.705,
+   "end": 9.653,
+   "duration": 4.948,
+   "words": 15
+  },
+  {
+   "sentence": "She had a double bottom, seven watertight compartments, and an armoured bow and stern for year-round Arctic sailing.",
+   "start": 9.653,
+   "end": 14.979,
+   "duration": 5.325,
+   "words": 18
+  },
+  {
+   "sentence": "She reached Greenland in record time, called at Nuuk, Sisimiut and Maniitsoq, then turned for home on January twenty-ninth.",
+   "start": 14.979,
+   "end": 20.735,
+   "duration": 5.757,
+   "words": 19
+  },
+  {
+   "sentence": "Aboard were fifty-five passengers, forty crew, frozen fish, and three and a quarter tons of Greenland's archives.",
+   "start": 20.735,
+   "end": 25.872,
+   "duration": 5.137,
+   "words": 17
+  },
+  {
+   "sentence": "Next day, in a storm south of Cape Farewell, she struck an iceberg and radioed that her engine room was flooding.",
+   "start": 25.872,
+   "end": 31.224,
+   "duration": 5.352,
+   "words": 21
+  },
+  {
+   "sentence": "Rescue ships searched through mountainous seas, but found no trace of her, and all ninety-five people aboard were lost.",
+   "start": 31.224,
+   "end": 36.658,
+   "duration": 5.433,
+   "words": 19
+  },
+  {
+   "sentence": "Luckily, watertight compartments can contain flooding.",
+   "start": 36.658,
+   "end": 39.099,
+   "duration": 2.441,
+   "words": 6
+  },
+  {
+   "sentence": "Unluckily, they only help while the damage stays inside them.",
+   "start": 39.099,
+   "end": 42.079,
+   "duration": 2.98,
+   "words": 10
+  },
+  {
+   "sentence": "It is like an egg box in a sink.",
+   "start": 42.079,
+   "end": 44.035,
+   "duration": 1.956,
+   "words": 9
+  },
+  {
+   "sentence": "One flooded cup is survivable; water crossing every wall is not.",
+   "start": 44.035,
+   "end": 47.77,
+   "duration": 3.735,
+   "words": 11
+  },
+  {
+   "sentence": "The search ended on February seventh.",
+   "start": 47.77,
+   "end": 49.888,
+   "duration": 2.118,
+   "words": 6
+  },
+  {
+   "sentence": "Afterwards, Greenland's closed Narsarsuaq airfield was reopened.",
+   "start": 49.888,
+   "end": 53.353,
+   "duration": 3.465,
+   "words": 7
+  },
+  {
+   "sentence": "Nine months later, her lifebuoy washed ashore in Iceland, the only wreckage ever found.",
+   "start": 53.353,
+   "end": 57.843,
+   "duration": 4.49,
+   "words": 14
+  },
+  {
+   "sentence": "Today it rests in Qaqortoq church, while Copenhagen's memorial remembers the ninety-five who never came home.",
+   "start": 57.843,
+   "end": 62.683,
+   "duration": 4.84,
+   "words": 16
+  }
+ ]
+}
